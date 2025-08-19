@@ -1,6 +1,7 @@
 import { Module } from '@nestjs/common';
-import { TypeOrmModule } from '@nestjs/typeorm';
 import { StudentsModule } from './students/students.module';
+import { AuthModule } from './auth/auth.module';
+import { TypeOrmModule } from '@nestjs/typeorm';
 import { Student } from './students/student.entity';
 
 @Module({
@@ -16,6 +17,7 @@ import { Student } from './students/student.entity';
       synchronize: true,
     }),
     StudentsModule,
+    AuthModule,
   ],
 })
 export class AppModule {}
